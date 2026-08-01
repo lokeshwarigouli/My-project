@@ -155,7 +155,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Developer
 
-**Your Name**
+*Lokeshwari Gouli
 
 GitHub: https://github.com/your-username
 
