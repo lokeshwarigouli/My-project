@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Food Saver</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍽️ Smart Food Saver</h1>
+        <p>Save food • Save money • Save the planet 🌱</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>➕ Add Leftover Food</h2>
+
+            <form id="foodForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Food name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="quantity"
+                    placeholder="Quantity"
+                    required
+                >
+
+                <select id="category" required>
+                    <option value="">Category</option>
+                    <option>Rice</option>
+                    <option>Vegetables</option>
+                    <option>Fruits</option>
+                    <option>Snacks</option>
+                    <option>Other</option>
+                </select>
+
+                <input
+                    type="date"
+                    id="expiry"
+                    required
+                >
+
+                <button type="submit">
+                    Save Food
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <section class="stats">
+
+            <div>
+                <h2 id="total">0</h2>
+                <p>Total Food</p>
+            </div>
+
+            <div>
+                <h2 id="saved">0</h2>
+                <p>Food Saved</p>
+            </div>
+
+        </section>
+
+
+        <section>
+
+            <h2>🥗 My Food</h2>
+
+            <div id="foodList"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

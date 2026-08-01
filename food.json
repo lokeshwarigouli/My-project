@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1785564300572,
+    "name": "panipuri",
+    "quantity": "2",
+    "expiry": "2026-08-01",
+    "category": "Snacks",
+    "used": false
+  },
+  {
+    "id": 1785564348422,
+    "name": "momos",
+    "quantity": "3",
+    "expiry": "2026-08-28",
+    "category": "Snacks",
+    "used": false
+  },
+  {
+    "id": 1785566943943,
+    "name": "Apple",
+    "quantity": "1kg",
+    "expiry": "2026-09-22",
+    "category": "Fruits",
+    "used": true
+  },
+  {
+    "id": 1785567428282,
+    "name": "banana",
+    "quantity": "12",
+    "expiry": "2026-03-12",
+    "category": "Fruits",
+    "used": false
+  }
+]
